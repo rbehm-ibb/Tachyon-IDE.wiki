@@ -14,14 +14,16 @@ The simple parser expects the help/*TXT files to have the following format:
     HIGH ( pin -- )			Make the pin a HIGH output (Sets DIRA)
     FLOAT ( pin -- )		Make the pin an input (Resets DIRA)
 
-* Lines staring with --- will be added to the description of all following words.
+* Lines starting with --- will be added to the description of all following words.
 
 * Word descriptions are one line, containing a (
 
 * The first word (delimited by <space>) will be taken as the FORTH word.
 * anything between the following ( ) will be taken as the parameters ( stack-in -- stack--out) 
-* the rest of the line will be taken as the descrption.
+* the rest of the line will be taken as the description.
 
-Below the sidebar will the list of found words is a text display. Clicking one row in the help will fill this text field with a better formatted description.
+Below the sidebar will be the list of found words is a text display. Clicking one row in the help will fill this text field with a better formatted description.
 
+### Idea for extension
+Couple this help function with the editor. If the cursor is on a word, automatically display its description.
 
